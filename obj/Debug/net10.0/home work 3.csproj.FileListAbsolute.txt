@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\C#\week 2\home work 3\bin\Debug\net10.0\home work 3.exe
+C:\Users\DELL\Desktop\C#\week 2\home work 3\bin\Debug\net10.0\home work 3.deps.json
+C:\Users\DELL\Desktop\C#\week 2\home work 3\bin\Debug\net10.0\home work 3.runtimeconfig.json
+C:\Users\DELL\Desktop\C#\week 2\home work 3\bin\Debug\net10.0\home work 3.dll
+C:\Users\DELL\Desktop\C#\week 2\home work 3\bin\Debug\net10.0\home work 3.pdb
+C:\Users\DELL\Desktop\C#\week 2\home work 3\obj\Debug\net10.0\home work 3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\C#\week 2\home work 3\obj\Debug\net10.0\home work 3.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\C#\week 2\home work 3\obj\Debug\net10.0\home work 3.AssemblyInfo.cs
+C:\Users\DELL\Desktop\C#\week 2\home work 3\obj\Debug\net10.0\home work 3.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\C#\week 2\home work 3\obj\Debug\net10.0\home work 3.dll
+C:\Users\DELL\Desktop\C#\week 2\home work 3\obj\Debug\net10.0\refint\home work 3.dll
+C:\Users\DELL\Desktop\C#\week 2\home work 3\obj\Debug\net10.0\home work 3.pdb
+C:\Users\DELL\Desktop\C#\week 2\home work 3\obj\Debug\net10.0\home work 3.genruntimeconfig.cache
+C:\Users\DELL\Desktop\C#\week 2\home work 3\obj\Debug\net10.0\ref\home work 3.dll
